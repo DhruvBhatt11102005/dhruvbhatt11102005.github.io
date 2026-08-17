@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="100%" height="100%">
+  <defs>
+    <linearGradient id="kshipraBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#021415"/>
+      <stop offset="50%" stop-color="#052426"/>
+      <stop offset="100%" stop-color="#021012"/>
+    </linearGradient>
+    <linearGradient id="kshipraCyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00f2fe"/>
+      <stop offset="100%" stop-color="#4facfe"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Dark Tech Background -->
+  <rect width="1200" height="675" fill="url(#kshipraBg)"/>
+  
+  <!-- Molecular Grid Lines -->
+  <g stroke="#00f2fe" stroke-width="0.75" opacity="0.15">
+    <line x1="100" y1="100" x2="400" y2="300"/>
+    <line x1="400" y1="300" x2="800" y2="200"/>
+    <line x1="800" y1="200" x2="1100" y2="500"/>
+    <polygon points="300,150 400,200 400,300 300,350 200,300 200,200" fill="none"/>
+    <polygon points="700,350 800,400 800,500 700,550 600,500 600,400" fill="none"/>
+    <circle cx="300" cy="150" r="4" fill="#00f2fe"/>
+    <circle cx="400" cy="200" r="4" fill="#00f2fe"/>
+    <circle cx="400" cy="300" r="4" fill="#00f2fe"/>
+    <circle cx="700" cy="350" r="4" fill="#00f2fe"/>
+  </g>
+
+  <!-- Header -->
+  <rect width="1200" height="90" fill="#021415" opacity="0.9"/>
+  
+  <!-- Logo -->
+  <circle cx="65" cy="45" r="14" fill="none" stroke="#00f2fe" stroke-width="3"/>
+  <circle cx="65" cy="45" r="5" fill="#00f2fe"/>
+  <text x="95" y="52" font-family="sans-serif" font-weight="bold" font-size="22" fill="#ffffff" letter-spacing="1">KSHIPRA</text>
+
+  <!-- Nav -->
+  <text x="680" y="52" font-family="sans-serif" font-weight="bold" font-size="15" fill="#00f2fe">Home</text>
+  <text x="750" y="52" font-family="sans-serif" font-size="15" fill="#e2e8f0">Products</text>
+  <text x="845" y="52" font-family="sans-serif" font-size="15" fill="#e2e8f0">About</text>
+  <text x="920" y="52" font-family="sans-serif" font-size="15" fill="#e2e8f0">Contact</text>
+  
+  <rect x="1000" y="26" width="140" height="42" rx="21" fill="url(#kshipraCyan)"/>
+  <text x="1030" y="52" font-family="sans-serif" font-weight="bold" font-size="14" fill="#021415">Enquire Now</text>
+
+  <!-- Content -->
+  <rect x="460" y="160" width="280" height="34" rx="17" fill="rgba(0,242,254,0.08)" stroke="rgba(0,242,254,0.3)" stroke-width="1"/>
+  <circle cx="478" cy="177" r="4" fill="#00f2fe"/>
+  <text x="492" y="182" font-family="sans-serif" font-weight="600" font-size="12" fill="#00f2fe" letter-spacing="2">QUALITY · SAFETY · COMPLIANCE</text>
+
+  <!-- Main Title -->
+  <text x="600" y="270" font-family="sans-serif" font-weight="bold" font-size="56" fill="#ffffff" text-anchor="middle">Global supply <tspan fill="#34d399">for</tspan></text>
+  <text x="600" y="350" font-family="sans-serif" font-weight="bold" font-size="64" fill="#34d399" text-anchor="middle">pharmaceutical &amp;</text>
+  <text x="600" y="430" font-family="sans-serif" font-weight="bold" font-size="64" fill="#38bdf8" text-anchor="middle">specialty chemistry</text>
+
+  <text x="600" y="510" font-family="sans-serif" font-size="17" fill="#94a3b8" text-anchor="middle">We partner with healthcare, life-sciences, research, and industry worldwide</text>
+  <text x="600" y="540" font-family="sans-serif" font-size="17" fill="#94a3b8" text-anchor="middle">— delivering defined specifications, rigorous documentation, and dependable logistics.</text>
+</svg>
