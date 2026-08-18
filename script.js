@@ -217,4 +217,51 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
   });
+
+  // 9. Toast Notification & Interactive Contact Button Handlers
+  const toast = document.createElement('div');
+  toast.className = 'toast-notification';
+  document.body.appendChild(toast);
+
+  let toastTimer = null;
+  function showToast(message) {
+    toast.innerHTML = `<span>✨</span><span>${message}</span>`;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => {
+      toast.classList.remove('show');
+    }, 3200);
+  }
+
+  // Email Copy & Open Handler
+  const emailBtn = document.getElementById('emailContactBtn');
+  if (emailBtn) {
+    emailBtn.addEventListener('click', (e) => {
+      const email = 'dtbhatt2005@gmail.com';
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(email).then(() => {
+          showToast('Email copied to clipboard! (dtbhatt2005@gmail.com)');
+        }).catch(() => {
+          showToast('Opening email client...');
+        });
+      } else {
+        showToast('Opening email client...');
+      }
+    });
+  }
+
+  // Phone Copy Handler
+  const phoneBtn = document.getElementById('phoneContactBtn');
+  if (phoneBtn) {
+    phoneBtn.addEventListener('click', (e) => {
+      const phone = '+918401587100';
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(phone).then(() => {
+          showToast('Phone number copied to clipboard! (+91 84015 87100)');
+        }).catch(() => {
+          showToast('Calling +91 84015 87100...');
+        });
+      }
+    });
+  }
 });

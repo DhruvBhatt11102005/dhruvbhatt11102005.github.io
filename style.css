@@ -1097,6 +1097,8 @@ section {
   display: flex;
   flex-direction: column;
   gap: 16px;
+  position: relative;
+  z-index: 10;
 }
 
 .contact-link-item {
@@ -1110,16 +1112,58 @@ section {
   font-family: var(--font-mono);
   font-size: 0.9rem;
   transition: all 0.25s ease;
+  position: relative;
+  z-index: 10;
+  cursor: pointer;
+  pointer-events: auto;
+  user-select: auto;
+  text-decoration: none;
 }
 
 .contact-link-item:hover {
   background: rgba(255, 255, 255, 0.08);
   border-color: var(--accent-gold);
-  transform: translateX(6px);
+  transform: translateX(6px) translateZ(15px);
+  box-shadow: 0 8px 25px rgba(245, 206, 122, 0.15);
 }
 
 .contact-link-item .arrow-icon {
   color: var(--accent-gold);
+  transition: transform 0.25s ease;
+}
+
+.contact-link-item:hover .arrow-icon {
+  transform: translate(2px, -2px);
+}
+
+/* Toast Notification */
+.toast-notification {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background: rgba(15, 22, 38, 0.92);
+  border: 1px solid var(--accent-gold);
+  color: var(--ink-primary);
+  padding: 14px 24px;
+  border-radius: var(--radius-md);
+  font-family: var(--font-mono);
+  font-size: 0.88rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5), 0 0 15px var(--accent-gold-glow);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  opacity: 0;
+  transform: translateY(20px) scale(0.95);
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  pointer-events: none;
+}
+
+.toast-notification.show {
+  opacity: 1;
+  transform: translateY(0) scale(1);
 }
 
 /* ---------------- FOOTER ---------------- */
