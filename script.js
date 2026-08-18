@@ -233,10 +233,10 @@ document.addEventListener('DOMContentLoaded', () => {
     }, 3200);
   }
 
-  // Email Copy & Open Handler
-  const emailBtn = document.getElementById('emailContactBtn');
-  if (emailBtn) {
-    emailBtn.addEventListener('click', (e) => {
+  // Email Copy & Open Handler for all mailto links (Navbar, Contact Card, etc.)
+  const mailtoLinks = document.querySelectorAll('a[href^="mailto:"]');
+  mailtoLinks.forEach((link) => {
+    link.addEventListener('click', (e) => {
       const email = 'dtbhatt2005@gmail.com';
       if (navigator.clipboard) {
         navigator.clipboard.writeText(email).then(() => {
@@ -248,7 +248,7 @@ document.addEventListener('DOMContentLoaded', () => {
         showToast('Opening email client...');
       }
     });
-  }
+  });
 
   // Phone Copy Handler
   const phoneBtn = document.getElementById('phoneContactBtn');
